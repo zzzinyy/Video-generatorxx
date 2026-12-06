@@ -1,0 +1,18 @@
+[
+  {
+    "id": "kit-default-es",
+    "name": "Canal Principal ES",
+    "accentColor": "#E63926",
+    "voice": "es-ES-AlvaroNeural",
+    "language": "es",
+    "watermark": {
+      "enabled": true,
+      "type": "text",
+      "text": "@zedsxx",
+      "position": "center",
+      "opacity": 45,
+      "scale": 1,
+      "antiTheftMotion": true
+    }
+  }
+]
